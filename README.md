@@ -12,6 +12,11 @@
 ### ⚡ Visit the academy — ورود به آکادمی
 
 [![Open Relay Academy](https://img.shields.io/badge/⚡_Relay_Academy-Open_the_academy-f5b041?style=for-the-badge)](https://relay.iphr.qzz.io)
+[![Fallback link](https://img.shields.io/badge/fallback-relay--academy.behnoudet.workers.dev-172334?style=for-the-badge)](https://relay-academy.behnoudet.workers.dev)
+
+🌐 **Live:** [relay.iphr.qzz.io](https://relay.iphr.qzz.io) ·
+**Fallback:** [relay-academy.behnoudet.workers.dev](https://relay-academy.behnoudet.workers.dev)
+(use the fallback if the main domain is filtered or unreachable on your network)
 
 **Relay Academy (آکادمی رله و حفاظت)** — a Persian, fully right-to-left online
 academy for electrical protection and relay testing.
