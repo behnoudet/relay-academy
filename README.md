@@ -5,13 +5,13 @@
 <br/>
 
 [![Version](https://img.shields.io/badge/version-1.0.0-f5b041?style=for-the-badge)](CHANGELOG.md)
-[![Live](https://img.shields.io/badge/live-relay--academy.relayacademy.workers.dev-172334?style=for-the-badge)](https://relay-academy.relayacademy.workers.dev)
+[![Live](https://img.shields.io/badge/live-relay.iphr.qzz.io-172334?style=for-the-badge)](https://relay.iphr.qzz.io)
 [![Language](https://img.shields.io/badge/language-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C%20(RTL)-f5b041?style=for-the-badge)](#-فارسی)
 [![License](https://img.shields.io/badge/license-Proprietary-lightgrey?style=for-the-badge)](LICENSE)
 
 ### ⚡ Visit the academy — ورود به آکادمی
 
-[![Open Relay Academy](https://img.shields.io/badge/⚡_Relay_Academy-Open_the_academy-f5b041?style=for-the-badge)](https://relay-academy.relayacademy.workers.dev)
+[![Open Relay Academy](https://img.shields.io/badge/⚡_Relay_Academy-Open_the_academy-f5b041?style=for-the-badge)](https://relay.iphr.qzz.io)
 
 **Relay Academy (آکادمی رله و حفاظت)** — a Persian, fully right-to-left online
 academy for electrical protection and relay testing.
@@ -32,7 +32,7 @@ payments, notifications, and a full admin panel.
 The whole academy runs at the edge on Cloudflare: a Next.js application
 deployed to Cloudflare Workers via OpenNext, backed by a D1 (SQLite) database.
 
-> 🌐 **Live:** [relay-academy.relayacademy.workers.dev](https://relay-academy.relayacademy.workers.dev)
+> 🌐 **Live:** [relay.iphr.qzz.io](https://relay.iphr.qzz.io)
 > · 📖 **User guide (Persian):** [docs/user-guide-fa.md](docs/user-guide-fa.md)
 > · 📝 **Changes:** [CHANGELOG.md](CHANGELOG.md)
 
@@ -113,7 +113,7 @@ This repository is a **public showcase**: documentation and artwork only.
 The source code of Relay Academy is private and proprietary — see
 [LICENSE](LICENSE). Students and visitors are welcome to use the live
 academy at
-[relay-academy.relayacademy.workers.dev](https://relay-academy.relayacademy.workers.dev).
+[relay.iphr.qzz.io](https://relay.iphr.qzz.io).
 
 ---
 
@@ -126,7 +126,7 @@ academy at
 قدرت که می‌خواهند جنبهٔ عملی کار — رله‌های حفاظتی، تست رله و راه‌اندازی
 پست‌های برق — را به‌صورت ساخت‌یافته یاد بگیرند.
 
-🌐 **سایت آکادمی:** [relay-academy.relayacademy.workers.dev](https://relay-academy.relayacademy.workers.dev)
+🌐 **سایت آکادمی:** [relay.iphr.qzz.io](https://relay.iphr.qzz.io)
 · 📖 **راهنمای کاربری:** [docs/user-guide-fa.md](docs/user-guide-fa.md)
 
 ### امکانات
@@ -154,6 +154,6 @@ D1 (SQLite) نگهداری می‌شوند.
 
 این مخزن یک **ویترین عمومی** است و فقط مستندات و تصاویر را در بر می‌گیرد؛ کد
 منبع آکادمی خصوصی و اختصاصی است ([LICENSE](LICENSE)). برای استفاده از آکادمی
-به [سایت زنده](https://relay-academy.relayacademy.workers.dev) مراجعه کنید.
+به [سایت زنده](https://relay.iphr.qzz.io) مراجعه کنید.
 
 </div>
