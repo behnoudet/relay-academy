@@ -6,6 +6,9 @@
 
 [![Version](https://img.shields.io/badge/version-1.0.0-f5b041?style=for-the-badge)](CHANGELOG.md)
 [![Live](https://img.shields.io/badge/live-relay.iphr.qzz.io-172334?style=for-the-badge)](https://relay.iphr.qzz.io)
+
+> **لینک جایگزین / Fallback:** [https://relay-academy.behnoudet.workers.dev](https://relay-academy.behnoudet.workers.dev) — اگر دامنهٔ اصلی در دسترس نبود از این آدرس استفاده کنید.
+
 [![Language](https://img.shields.io/badge/language-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C%20(RTL)-f5b041?style=for-the-badge)](#-فارسی)
 [![License](https://img.shields.io/badge/license-Proprietary-lightgrey?style=for-the-badge)](LICENSE)
 
